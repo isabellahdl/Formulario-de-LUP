@@ -112,7 +112,7 @@ E no fim da Seção 3 → *Próxima seção* (Seção 4).
 - **Respostas:** aba *Respostas → Abrir no Excel* — uma linha por envio, com o link do anexo.
 - **Arquivos:** pasta do SharePoint/OneDrive indicada no item 1.
 
-### Opcional – Automatizar com Power Automate (conector padrão, sem licença premium)
+### Opcional – Automatizar com Power Automate (passo a passo completo em `PASSO-A-PASSO-POWER-AUTOMATE.md`)
 Modelo: *"Quando uma nova resposta é enviada" → "Obter detalhes da resposta"*. Depois:
 1. **Adicionar item** numa Lista do SharePoint `Controle de LUPs`
    (colunas: Protocolo, Nome, Matrícula, Área, Turno, Líder, Título, Tipo, Setores, Link do arquivo,
