@@ -47,7 +47,7 @@ Imagem da seção: `fluxo-lup.png`
 | 2 | Matrícula | Texto (restrição: número) | Sim |
 | 3 | Área / Setor | Escolha (Envase, Utilidades, … – liste as áreas) ou Texto | Sim |
 | 4 | Turno | Escolha: A / B / C / Administrativo | Sim |
-| 5 | Líder imediato | Texto | Sim |
+| 5 | E-mail do líder imediato | Escolha (lista com os e-mails dos líderes) – necessário para o Power Automate | Sim |
 
 ### Seção 2 – Sobre a LUP
 
