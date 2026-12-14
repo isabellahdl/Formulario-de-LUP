@@ -1,5 +1,7 @@
 # Formulário de LUP
 
+> **Sem acesso ao Google?** Use a versão Microsoft 365: [`microsoft-forms/ROTEIRO-MICROSOFT-FORMS.md`](microsoft-forms/ROTEIRO-MICROSOFT-FORMS.md) + imagem do fluxo [`microsoft-forms/fluxo-lup.png`](microsoft-forms/fluxo-lup.png).
+
 Página didática que explica o **Processo da Ferramenta LUP** (fluxo interativo) e
 recebe o **anexo da LUP** enviado pelo colaborador.
 
