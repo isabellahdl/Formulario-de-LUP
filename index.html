@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formulário de LUP – Envio e Fluxo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Ferramenta LUP · Lição de Um Ponto</p>
+    <h1>Envie sua LUP</h1>
+    <p class="lead">Entenda o caminho que a sua LUP percorre e anexe o arquivo no formulário abaixo. Leva menos de 3 minutos.</p>
+    <div class="hero-actions">
+      <a class="btn btn-light" href="#formulario">Ir para o formulário</a>
+      <a class="btn btn-ghost" href="#fluxo">Ver o fluxo</a>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C360,90 720,0 1080,30 C1260,45 1380,60 1440,55 L1440,80 L0,80 Z"/></svg>
+</header>
+
+<main class="wrap">
+
+  <!-- O QUE É -->
+  <section class="card intro">
+    <h2>O que é uma LUP?</h2>
+    <p>A <strong>LUP (Lição de Um Ponto)</strong> é um material curto e visual que ensina <strong>uma única coisa</strong>: um conhecimento básico, como resolver um problema ou uma melhoria feita na área. Ela serve para treinar rapidamente toda a equipe.</p>
+    <div class="types">
+      <div class="type"><span class="tag tag-a">Básica</span><p>Conhecimento fundamental de uma tarefa, equipamento ou padrão.</p></div>
+      <div class="type"><span class="tag tag-a">Problema</span><p>Como identificar e resolver uma falha que já aconteceu.</p></div>
+      <div class="type"><span class="tag tag-b">Melhoria</span><p>Uma mudança que deixou o processo mais seguro, rápido ou com mais qualidade.</p></div>
+    </div>
+  </section>
+
+  <!-- FLUXO -->
+  <section id="fluxo" class="card">
+    <h2>Processo da Ferramenta LUP</h2>
+    <p class="muted">Toque em cada etapa para ver os detalhes. O caminho muda conforme o tipo da LUP.</p>
+
+    <div class="path-switch" role="tablist" aria-label="Escolha o tipo de LUP">
+      <button role="tab" class="chip active" data-path="all" aria-selected="true">Fluxo completo</button>
+      <button role="tab" class="chip" data-path="a" aria-selected="false">Básica / Problema</button>
+      <button role="tab" class="chip" data-path="b" aria-selected="false">Melhoria</button>
+    </div>
+
+    <ol class="flow">
+      <li class="step" data-paths="a b">
+        <button class="step-head"><span class="num">1</span><span class="title">LUP criada pelo operador</span><span class="who">Operador</span></button>
+        <div class="step-body"><p>Você elabora a LUP (modelo padrão) e envia por este formulário. Informe se ela é <strong>Básica, Problema ou Melhoria</strong> — isso define o próximo passo.</p></div>
+      </li>
+
+      <li class="fork" data-paths="a b"><span>Qual o tipo?</span></li>
+
+      <li class="step branch-a" data-paths="a">
+        <button class="step-head"><span class="num">2A</span><span class="title">Básica e Problema: Líder valida</span><span class="who">Líder</span></button>
+        <div class="step-body"><p>O líder da área revisa o conteúdo. Estando correta, a LUP é <strong>aprovada</strong>.</p></div>
+      </li>
+      <li class="step branch-a" data-paths="a">
+        <button class="step-head"><span class="num">3A</span><span class="title">LUP disponibilizada para treinamento</span><span class="who">Área</span></button>
+        <div class="step-body"><p>Após aprovada, a LUP já pode ser usada para treinar a equipe.</p></div>
+      </li>
+
+      <li class="step branch-b" data-paths="b">
+        <button class="step-head"><span class="num">2B</span><span class="title">Melhoria: GA encaminha para validação</span><span class="who">GA</span></button>
+        <div class="step-body"><p>O GA envia a LUP para os setores indicados validarem: <strong>Área, SSMSA, Qualidade e Manutenção</strong>. Após todos aprovarem, segue para a próxima etapa.</p></div>
+      </li>
+      <li class="step branch-b" data-paths="b">
+        <button class="step-head"><span class="num">3B</span><span class="title">GA reforma as LUPs para a área treinar</span><span class="who">GA</span></button>
+        <div class="step-body"><p>O GA ajusta a versão final (padronização, ajustes pedidos pelos validadores) e libera para treinamento.</p></div>
+      </li>
+
+      <li class="merge" data-paths="a b"><span>Caminhos se encontram</span></li>
+
+      <li class="step" data-paths="a b">
+        <button class="step-head"><span class="num">4</span><span class="title">Formalização ao Pilar ET</span><span class="who">GA · até o 5º dia útil</span></button>
+        <div class="step-body"><p>Até o <strong>5º dia útil do mês seguinte</strong>, o GA formaliza as LUPs criadas ao Pilar ET através do Forms.</p></div>
+      </li>
+      <li class="step" data-paths="a b">
+        <button class="step-head"><span class="num">5</span><span class="title">Pilar ET inclui na base de controle</span><span class="who">Pilar ET</span></button>
+        <div class="step-body"><p>A LUP passa a constar na base de controle de LUPs, garantindo rastreabilidade.</p></div>
+      </li>
+      <li class="step" data-paths="a b">
+        <button class="step-head"><span class="num">6</span><span class="title">Arquivo na “Lista Mestre” do GIGA</span><span class="who">GA</span></button>
+        <div class="step-body"><p>Após o fechamento, o GA arquiva as LUPs na Lista Mestre do GIGA.</p></div>
+      </li>
+      <li class="end" data-paths="a b"><span>FIM ✓</span></li>
+    </ol>
+  </section>
+
+  <!-- DICAS -->
+  <section class="card tips">
+    <h2>Antes de enviar, confira</h2>
+    <ul class="checklist">
+      <li>A LUP ensina <strong>um único ponto</strong>.</li>
+      <li>Tem mais imagem do que texto (fotos, setas, destaques).</li>
+      <li>Está no <strong>modelo padrão</strong> e com título claro.</li>
+      <li>Seu nome, área e data estão preenchidos no documento.</li>
+    </ul>
+  </section>
+
+  <!-- FORMULÁRIO -->
+  <section id="formulario" class="card form-card">
+    <h2>Formulário de envio</h2>
+    <p class="muted">Campos com <span class="req">*</span> são obrigatórios.</p>
+
+    <form id="lupForm" novalidate>
+      <fieldset>
+        <legend>1. Seus dados</legend>
+        <div class="grid">
+          <label>Nome completo <span class="req">*</span>
+            <input name="nome" required autocomplete="name"></label>
+          <label>Matrícula <span class="req">*</span>
+            <input name="matricula" required inputmode="numeric"></label>
+          <label>Área / Setor <span class="req">*</span>
+            <input name="area" required placeholder="Ex.: Envase, Utilidades…"></label>
+          <label>Turno <span class="req">*</span>
+            <select name="turno" required>
+              <option value="">Selecione</option>
+              <option>A</option><option>B</option><option>C</option><option>Administrativo</option>
+            </select></label>
+          <label>Líder imediato <span class="req">*</span>
+            <input name="lider" required></label>
+          <label>E-mail (opcional, para receber retorno)
+            <input name="email" type="email" autocomplete="email"></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Sobre a LUP</legend>
+        <label>Título da LUP <span class="req">*</span>
+          <input name="titulo" required maxlength="120"></label>
+
+        <p class="field-label">Tipo da LUP <span class="req">*</span></p>
+        <div class="radio-cards">
+          <label class="rc"><input type="radio" name="tipo" value="Básica" required><span><strong>Básica</strong><small>Validação: Líder</small></span></label>
+          <label class="rc"><input type="radio" name="tipo" value="Problema"><span><strong>Problema</strong><small>Validação: Líder</small></span></label>
+          <label class="rc"><input type="radio" name="tipo" value="Melhoria"><span><strong>Melhoria</strong><small>Validação: GA + setores</small></span></label>
+        </div>
+
+        <div id="setoresBox" class="setores" hidden>
+          <p class="field-label">Setores que devem validar esta melhoria</p>
+          <div class="checks">
+            <label><input type="checkbox" name="setores" value="Área" checked> Área</label>
+            <label><input type="checkbox" name="setores" value="SSMSA"> SSMSA</label>
+            <label><input type="checkbox" name="setores" value="Qualidade"> Qualidade</label>
+            <label><input type="checkbox" name="setores" value="Manutenção"> Manutenção</label>
+          </div>
+        </div>
+
+        <div class="grid">
+          <label>Equipamento / Local
+            <input name="equipamento"></label>
+          <label>Data de criação <span class="req">*</span>
+            <input name="data" type="date" required></label>
+        </div>
+        <label>Descreva em poucas palavras o que a LUP ensina <span class="req">*</span>
+          <textarea name="descricao" rows="3" required maxlength="600"></textarea></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Anexo da LUP</legend>
+        <div id="drop" class="drop" tabindex="0">
+          <input id="arquivo" name="arquivo" type="file" accept=".pdf,.ppt,.pptx,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png" required>
+          <div class="drop-ui">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0l-4 4m4-4l4 4M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p><strong>Toque para escolher</strong> ou arraste o arquivo aqui</p>
+            <small>PDF, PowerPoint, Word, Excel ou imagem · até 20 MB</small>
+          </div>
+          <div id="fileInfo" class="file-info" hidden></div>
+        </div>
+      </fieldset>
+
+      <label class="confirm"><input type="checkbox" name="confirmo" required> Confirmo que a LUP segue o modelo padrão e que as informações estão corretas. <span class="req">*</span></label>
+
+      <p id="formError" class="form-error" role="alert" hidden></p>
+      <button id="submitBtn" class="btn btn-primary" type="submit">Enviar LUP</button>
+    </form>
+
+    <div id="success" class="success" hidden>
+      <div class="check">✓</div>
+      <h3>LUP enviada!</h3>
+      <p>Protocolo: <strong id="protocolo"></strong></p>
+      <p id="nextStep" class="muted"></p>
+      <button class="btn btn-ghost-dark" id="novoEnvio" type="button">Enviar outra LUP</button>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">Dúvidas sobre o processo? Fale com seu líder ou com o GA da área.</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
